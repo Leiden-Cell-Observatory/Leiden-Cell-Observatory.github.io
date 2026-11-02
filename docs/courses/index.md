@@ -13,13 +13,13 @@ For training on a specific microscopes please contact the operators.
 - [PhD course microscopy](phd-course.md)
 
 ## External microscopy courses
-An overview of all microscopy education in the Netherlands is assembled by the [NVvM](https://www.microscopie.nl) and can be found [here](https://nvvm.microscopie.nl/courses-events/){:target="_blank"}.   
+An overview of all microscopy education in the Netherlands is assembled by the [NVvM](https://www.microscopie.nl){:target="_blank"} and can be found [here](https://nvvm.microscopie.nl/courses-events/){:target="_blank"}.   
 
 ## Conferences and Events
 - [ELMI Conference Database](https://elmi.embl.org/conferences-meetings/){:target="_blank"} - Database with microscopy conferences
 
 ## Online Resources
-An overview of online training resources can be found [here](../resources.md).
-- Dutch Microscopy society - [NVvM](https://nvvm.microscopie.nl/){:target="_blank"}
-- Image analysis forum [Image.sc](https://forum.image.sc/){:target="_blank"}
+An overview of online training resources can be found [here](../resources.md).   
+- Dutch Microscopy society - [NVvM](https://nvvm.microscopie.nl/){:target="_blank"}    
+- Image analysis forum [Image.sc](https://forum.image.sc/){:target="_blank"}    
 
