@@ -23,7 +23,7 @@ hide:
 [jwillemse@biology.leidenuniv.nl](mailto:jwillemse@biology.leidenuniv.nl)
 
 - ![Enebie Ramos Cáceres](https://www.universiteitleiden.nl/binaries/content/gallery/ul2/portraits/science/r/enebie-ramos-caceres.jpg/enebie-ramos-caceres.jpg/d200x250)   
-**Amit Cherian (LIC) - [Profile](https://www.universiteitleiden.nl/en/staffmembers/enebie-ramos-caceres#tab-1){:target="_blank"}**  
+**Enebie Ramos Cáceres (LIC) - [Profile](https://www.universiteitleiden.nl/en/staffmembers/enebie-ramos-caceres#tab-1){:target="_blank"}**  
 [a.cherian@lic.leidenuniv.nl](mailto:e.ramos.caceres@lic.leidenuniv.nl)
 
 </div>
