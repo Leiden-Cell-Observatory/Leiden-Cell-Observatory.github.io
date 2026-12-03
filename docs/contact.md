@@ -22,9 +22,9 @@ hide:
 **Joost Willemse (IBL) - [Profile](https://www.universiteitleiden.nl/en/staffmembers/joost-willemse#tab-1){:target="_blank"}**  
 [jwillemse@biology.leidenuniv.nl](mailto:jwillemse@biology.leidenuniv.nl)
 
-- ![Amit Cherian](https://www.universiteitleiden.nl/binaries/content/gallery/ul2/portraits/science/c/amit-cherian.jpg/amit-cherian.jpg/d200x250)   
-**Amit Cherian (LIC) - [Profile](https://www.universiteitleiden.nl/en/staffmembers/amit-cherian#tab-1){:target="_blank"}**  
-[a.cherian@lic.leidenuniv.nl](mailto:a.cherian@lic.leidenuniv.nl)
+- ![Enebie Ramos Cáceres](https://www.universiteitleiden.nl/binaries/content/gallery/ul2/portraits/science/r/enebie-ramos-caceres.jpg/enebie-ramos-caceres.jpg/d200x250)   
+**Amit Cherian (LIC) - [Profile](https://www.universiteitleiden.nl/en/staffmembers/enebie-ramos-caceres#tab-1){:target="_blank"}**  
+[a.cherian@lic.leidenuniv.nl](mailto:e.ramos.caceres@lic.leidenuniv.nl)
 
 </div>
 
